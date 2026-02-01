@@ -1,0 +1,10 @@
+{
+  "seed_pages": [
+    "https://www.keellssuper.com/promotions",
+    "https://www.keellssuper.com/showcase/items/keells_products",
+    "https://www.keellssuper.com/showcase/items/keells_exclusives"
+  ],
+  "alert_drop_lkr": 20,
+  "headless": false,
+  "max_items_per_page": 200
+}
